@@ -1,0 +1,26 @@
+# macOS and IDE files
+.DS_Store
+.idea/
+
+# Working media the scripts read and write (event files, not code)
+**/Source/
+**/Output/
+**/Moved/
+**/Display/
+**/Test/
+**/tempDisplay/
+
+# Claude Code: commit CLAUDE.md, the shared settings.json and shared commands/skills/agents.
+# Personal files (settings.local.json, agent-memory, worktrees) stay local.
+.claude/*
+**/.claude/*
+!.claude/CLAUDE.md
+!**/.claude/CLAUDE.md
+!.claude/settings.json
+!**/.claude/settings.json
+!.claude/commands/
+!**/.claude/commands/
+!.claude/skills/
+!**/.claude/skills/
+!.claude/agents/
+!**/.claude/agents/
