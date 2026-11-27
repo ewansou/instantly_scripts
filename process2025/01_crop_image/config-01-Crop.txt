@@ -4,9 +4,9 @@
 POLL_INTERVAL=5
 
 # The crop geometry variables. (change when needed)
-WIDTH=56
-HEIGHT=10
-X=20
+WIDTH=900
+HEIGHT=1800
+X=22
 Y=20
 
 # full command to execute.
