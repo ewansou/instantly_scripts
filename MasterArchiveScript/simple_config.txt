@@ -1,0 +1,19 @@
+# ============================================================================
+# SIMPLE ARCHIVE SCRIPT - CONFIGURATION FILE (used by simple.sh)
+# ============================================================================
+#
+# Moves ONE event folder (and everything inside it) into a destination folder.
+# Double click simple_archive.bat on the computer desktop to run it.
+#
+# The script asks staff for the event year, month, day and Event ID, then replaces
+# YYYYMMDD_eventId in the paths below with them, e.g. 20261111_ICA.
+#
+# SOURCE_FOLDER       The event folder to move.
+# DESTINATION_FOLDER  Where it goes. The event folder ends up INSIDE this folder, keeping its name.
+#
+# The script stops without moving anything if the event folder is not found or the destination
+# already has a folder with the same name.
+# ============================================================================
+
+SOURCE_FOLDER=C:/Users/ewans/Desktop/EventPhotos/YYYYMMDD_eventId
+DESTINATION_FOLDER=C:/Users/ewans/Dropbox/Operations/thisweek/INTELPC/PastEvents
